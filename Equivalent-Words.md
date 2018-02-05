@@ -9,4 +9,16 @@ We tried many approaches, some failing, some others too slow, until we got to kn
 Very briefly, graphs are a system of _nodes_ that can be linked through _edges_ to many others. 
 In our example, each word in the dictionary is a node that is linked to one other only if we can turn it into the other in a single step respecting the conditions of the tasks. Many linkages can be established from every single node. Once we are provided with the right tool for building a graph, it should also be able to navigate through it and so to provide some algorithms of its own for finding the best pathway in linking two nodes, and the game is won. Our chosen tool has been [NetworkX](https://networkx.github.io/) module.
 
+At that point, the challenge had changed: we had now to build the graph in an efficient way that didn't need hours to be built. After a lot of struggle and discussions, also with other groups, we managed to make it through in a very smart way. We were trying to count every time for each couple an edit or a Hamming distance, without thinking about the concepts that those distances relied on. We had to change our point of view. Let's analyze together our code to understand what we did**.
+
+### Protograph construction 
+All the words linked one to each other have in common a set of letters with a different one in a certain position, or. It's not just about couples of words, but even very large clusters of words can be formed around that common structure with a single variable letter. Again, following the same logic, many different clusters can be built, with all the words of the dictionary. In the following step, we build up a dictionary in which all the possible clusters are collected inside lists associated, as a value, to a key = to the common part of the words contained.
+
+Now, it's not hard to imagine that many words do actually fit in more than one cluster.
+These words in common between various clusters will be the key for building the complete graph at the end of the following step.
+This is the reason why this dictionary is called protograph: it creates a trace for all the edges that will link the nodes in the graph.
+
+### Graph construction and finding the pathway.
+
+
 
