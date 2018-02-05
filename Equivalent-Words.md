@@ -2,7 +2,7 @@
 
 Our task was to write a code that, given a dictionary* of English words (we provide the repository with one: [words_alpha.txt](https://github.com/dwyl/english-words/blob/master/words_alpha.txt)), was able to modify one word (`first` in the code) into a second one (`last`). All the intermediate words in the pathway had to be contained in the dictionary too. 
 
-Two kinds of approach have been requested: a simplified one, in which the two words have to be linked by only substitutions of single letters at a time, and a general one, in which the linkage accepts also deletions and insertions.
+Two kinds of approach have been requested: a [simplified](https://github.com/frasca17/4th-Assignment/blob/master/SimplifiedEquivalentWords.py) one, in which the two words have to be linked by only substitutions of single letters at a time, and a general one, in which the linkage accepts also deletions and insertions.
 
 We tried many approaches, some failing, some others too slow, until we got to know about Graphs and graph theory. Even if actually we are not expert about graph theory, we fully understood its potential in solving our problem [as a data structure](https://en.wikipedia.org/wiki/Graph_(abstract_data_type)). 
 
