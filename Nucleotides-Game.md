@@ -26,7 +26,7 @@ Here below there is how we define them:
 
 We found some lethal combinations. 
 Here below some examples:
-https://github.com/frasca17/4th-Assignment/blob/master/Utilities/Example%20of%20lethal%20combinations.JPG?raw=true
+![](https://github.com/frasca17/4th-Assignment/blob/master/Utilities/Example%20of%20lethal%20combinations.JPG?raw=true)
 
 So we suppose that the best algorithm for a winning strategy should be "intelligent enough" to lead the other player to a lethal combination.
 
