@@ -1,3 +1,5 @@
+# Playing with DNA
+
 Two players play the following game with a nucleotide sequence of
 length n = nA + nT + nC + nG , where nA, nT , nC , and nG are the
 number of A,T,C, and G in the sequence. 
