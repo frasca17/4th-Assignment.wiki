@@ -22,4 +22,8 @@ We also tried  to give a definition of winning and loosing combinations:
 
 We found some lethal combinations. 
 Here below some examples:
+![](https://github.com/frasca17/4th-Assignment/blob/master/Example%20of%20lethal%20combinations.JPG?raw=true)
+
+Although our effort we did not find a general analitic solution.
+
 
