@@ -16,7 +16,7 @@ Our solving strategy is started thinking about this situation as a sort of "four
 So trying to play at this game we saw that, if during the game it develops a situation in which a column stays constant in nucleotides number, the winning strategy (supposing that both players are playing "at their best") is keeping the other player with a multiple of 3 nucleotides.
 But this strategy is not "universal" because, if the "fixed column" is modified, the rule of keeping the other player with a multiple of 3 nucleotides looses its value.
 
-During numerous hours we spent "playing cards" simulating the game (finding real nucleotides would have been too difficult!) we encountered some special combinations of cards that we define as winning or loosing combinations.
+During  the numerous hours we spent "playing cards" simulating the game (finding real nucleotides would have been too difficult!) we encountered some special combinations of cards that we define as winning or loosing combinations.
 Here below there is how we define them:
 
 1) Winning Combo: it is a combination of nucleotides in which if the player plays at his best, he/she can lead the other player (supposing that both players are playing "at their best") to a lethal combination
