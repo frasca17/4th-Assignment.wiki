@@ -19,8 +19,8 @@ But this strategy is not "universal" because, if the "fixed column" is modified,
 During numerous hours we spent "playing cards" simulating the game (finding real nucleotides would have been too difficult!) we encountered some special combinations of cards that we define as winning or loosing combinations.
 Here below there is how we define them:
 
-1) Winning Combo: it is a combinations of nucleotides in which if the player plays at his best, he/she can lead the other player (supposing that both players are playing "at their best") to a lethal combination
-2) Loosing Combo: it is a combinations of nucleotides in whichever moves the player tries to do (always supposing that both players are playing "at their best"), he/she cannot win.
+1) Winning Combo: it is a combination of nucleotides in which if the player plays at his best, he/she can lead the other player (supposing that both players are playing "at their best") to a lethal combination
+2) Loosing Combo: it is a combination of nucleotides in whichever moves the player tries to do (always supposing that both players are playing "at their best"), he/she cannot win.
 
 We found some lethal combinations. 
 Here below some examples:
